@@ -1,0 +1,82 @@
+{
+  "preferences": {
+    "price_sensitive": true,
+    "quality_focused": true,
+    "health_first": true,
+    "location": "上海闵行",
+    "interests": ["employment", "housing", "policy", "skills"]
+  },
+  "news_sources": [
+    {
+      "name": "新华社",
+      "url": "http://www.xinhuanet.com/english/rss/",
+      "category": "national",
+      "priority": 1
+    },
+    {
+      "name": "央视新闻",
+      "url": "http://news.cctv.com/rss/",
+      "category": "national",
+      "priority": 1
+    },
+    {
+      "name": "人民日报",
+      "url": "http://paper.people.com.cn/rmrb/html/rss/",
+      "category": "national",
+      "priority": 1
+    },
+    {
+      "name": "BBC World",
+      "url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "category": "international",
+      "priority": 2
+    },
+    {
+      "name": "CNN",
+      "url": "http://rss.cnn.com/rss/cnn_topstories.rss",
+      "category": "international",
+      "priority": 2
+    },
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "category": "international",
+      "priority": 2
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/news/rssFeed/worldNews",
+      "category": "international",
+      "priority": 2
+    },
+    {
+      "name": "财联社",
+      "url": "https://www.cls.cn/rss",
+      "category": "finance",
+      "priority": 3
+    },
+    {
+      "name": "微博热搜",
+      "url": "https://m.weibo.cn/api/container/getIndex?containerid=106003type%3D25%26t%3D3%26disable_hot%3D1%26filter_type%3Drealtimehot",
+      "category": "social",
+      "priority": 3
+    }
+  ],
+  "output_settings": {
+    "format": "markdown",
+    "include_commentary": true,
+    "language": "zh-CN",
+    "timezone": "Asia/Shanghai"
+  },
+  "schedule": {
+    "morning": "0 8 * * *",
+    "noon": "0 12 * * *",
+    "evening": "0 18 * * *"
+  },
+  "filters": {
+    "min_relevance_score": 0.5,
+    "max_items_per_category": 5,
+    "exclude_keywords": [],
+    "include_keywords": []
+  }
+}

@@ -1,0 +1,27 @@
+# 依赖包列表
+# 嘟嘟的升级版资讯简报系统
+
+# Python标准库（无需安装）
+# urllib.request
+# xml.etree.ElementTree
+# json
+# argparse
+# datetime
+# pathlib
+
+# 可选依赖（用于增强功能）
+python-dateutil>=2.8.0  # 日期处理
+pytz>=2021.0  # 时区处理
+requests>=2.25.0  # HTTP请求
+beautifulsoup4>=4.9.0  # HTML解析
+lxml>=4.6.0  # XML处理
+markdown>=3.3.0  # Markdown处理
+pyyaml>=5.4.0  # YAML配置
+# redis>=3.5.0  # 缓存（可选）
+# celery>=5.0.0  # 任务队列（可选）
+
+# 开发依赖（仅用于开发）
+pytest>=6.0.0  # 单元测试
+flake8>=3.8.0  # 代码风格检查
+black>=21.0.0  # 代码格式化
+mypy>=0.812  # 类型检查
