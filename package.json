@@ -1,0 +1,49 @@
+{
+  "name": "china-briefing-enhanced",
+  "version": "2.0.0",
+  "description": "升级版多尺度中文资讯简报系统，带嘟嘟个性化点评",
+  "author": "嘟嘟",
+  "email": "yaner_zf@foxmail.com",
+  "license": "MIT",
+  "keywords": [
+    "news",
+    "briefing",
+    "chinese",
+    "multi-scale",
+    "personalized",
+    "duodu",
+    "openclaw"
+  ],
+  "categories": [
+    "news",
+    "productivity",
+    "personalization"
+  ],
+  "main": "scripts/briefing_generator.py",
+  "scripts": {
+    "start": "python3 scripts/briefing_generator.py --scale all",
+    "test": "python3 test_briefing.py",
+    "generate": "python3 scripts/briefing_generator.py --scale all --output briefing.md",
+    "street": "python3 scripts/briefing_generator.py --scale street",
+    "global": "python3 scripts/briefing_generator.py --scale global"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yaner-zf/china-briefing-enhanced.git"
+  },
+  "dependencies": {},
+  "optionalDependencies": {
+    "python-dateutil": ">=2.8.0",
+    "requests": ">=2.25.0"
+  },
+  "engines": {
+    "python": ">=3.8"
+  },
+  "openclaw": {
+    "skill": true,
+    "category": "news",
+    "priority": 1,
+    "autoLoad": true,
+    "configurable": true
+  }
+}

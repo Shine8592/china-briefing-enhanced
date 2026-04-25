@@ -1,0 +1,44 @@
+name: 🚀 发布资讯简报技能
+
+on:
+  push:
+    branches: [ master, main ]
+  release:
+    types: [ published ]
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: 📥 检出代码
+      uses: actions/checkout@v3
+    
+    - name: 🐍 设置 Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.9'
+    
+    - name: ✅ 运行测试
+      run: |
+        python3 test_briefing.py
+    
+    - name: 📊 生成简报
+      run: |
+        python3 scripts/briefing_generator.py --scale all --output briefing.md
+    
+    - name: 📤 上传产物
+      uses: actions/upload-artifact@v3
+      with:
+        name: briefing-output
+        path: |
+          briefing.md
+          README.md
+          api-reference.md
+    
+    - name: 🎉 发布成功通知
+      if: success()
+      run: |
+        echo "✅ 技能发布成功！"
+        echo "📦 版本: ${{ github.ref_name }}"
+        echo "🌐 仓库: ${{ github.repository }}"
